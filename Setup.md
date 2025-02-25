@@ -31,6 +31,8 @@ Sollte die Waage mal flasche Werte anzeigen, kannst du "Tare Scale" klicken oder
 
 **Hinweis:** Das ganze Bambu AMS Setting funktioniert nur so lange, wie Bambulab seine Schnittstelle offen lässt. Sollten sie diese, wie bereits angekündigt, für alle Drucker schließen, wird das nicht mehr funktionieren.
 
+***
+
 ## *EN*
 
 * After installation, the ESP32 restarts and creates a WLan access point with the name FilaMan. Connect to it and a page with the settings for your own WLan will open.

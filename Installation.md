@@ -21,6 +21,7 @@ Dazu benötigst du den Chrome Browser.
 
 2) Du kannst dir entweder die Firmware selber kompilieren und auf deinen ESP32 laden. Dazu benötigst du allerdings etwas Grundkenntnisse im Umgang mit PlatformIO. Dazu gibt es reichlich Anleitungen im Netz.
 
+***
 
 ## *EN*
 
@@ -42,5 +43,3 @@ For this you need the Chrome browser.
 ![Connect](_img/3-install-esp.png)
 
 2) You can either compile the firmware yourself and load it onto your ESP32. To do this, however, you need some basic knowledge of PlatformIO. There are plenty of instructions on the net.
-
-Translated with DeepL.com (free version)
