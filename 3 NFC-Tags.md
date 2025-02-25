@@ -13,7 +13,7 @@
 * Wähle nun eine noch nicht verknüpfte Spule aus und klicke auf "Write Tag". Das Display wird anzeigen "Waiting for Tag". Lege nun deine Spule mit dem Tag auf den Filaman.
 * War der Vorgang erfolgreich, dann erschein ein entsprechendes Symbol im Display. Falls nicht, erscheint eine Meldung.
 
-![MainScreen](_img(mainscreen.png)
+![MainScreen](_img/mainscreen.png)
 
 ***
 
@@ -30,4 +30,4 @@
 * Now select a spool that is not yet linked and click on “Write Tag”. The display will show “Waiting for Tag”. Now place your coil with the tag on the Filaman.
 * If the process was successful, a corresponding symbol will appear on the display. If not, a message will appear.
 
-![MainScreen](_img(mainscreen.png)
+![MainScreen](_img/mainscreen.png)
