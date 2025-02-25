@@ -14,7 +14,7 @@
 * Im FilaMan Webinterface wird erkannt, wenn es eine Setting ID zum Filament gibt und es erscheint der Button zum speichern der Settings im Spoolman (5. im Bild)
 * Das war es auch schon :)
 
-![MainScreen](_img/mainscreen.png)
+![MainScreen](_img/6-mainscreen.png)
 
 ***
 
@@ -32,4 +32,4 @@
 * The FilaMan web interface recognizes if there is a setting ID for the filament and the button to save the settings in Spoolman appears (5th in the picture)
 * That's it already :)
 
-![MainScreen](_img/mainscreen.png)
+![MainScreen](_img/6-mainscreen.png)
