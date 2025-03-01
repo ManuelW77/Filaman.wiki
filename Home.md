@@ -1,6 +1,8 @@
 # Welcome to the Filaman wiki!
 Hinweis: Das wiki enthält immer DE und EN untereinander
 
+Discord: [https://discord.gg/vMAx2gf5](https://discord.gg/vMAx2gf5)
+
 ***
 
 # *DE*
