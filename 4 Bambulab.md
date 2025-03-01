@@ -16,6 +16,11 @@
 
 ![MainScreen](_img/6-mainscreen.png)
 
+### Bambu neu verbinden
+* Sollte FilaMan nicht mehr mit dem Bambu Drucker verbunden sein, kannst du die Verbindung mit klick auf den roten Punkt in der Manuleite neu initiiren.
+
+![reconnect](_img/7-enable.png)
+
 ***
 
 ## *EN*
@@ -33,3 +38,8 @@
 * That's it already :)
 
 ![MainScreen](_img/6-mainscreen.png)
+
+### Reconnect Bambu
+* If FilaMan is no longer connected to the Bambu printer, you can reinitiate the connection by clicking on the red dot in the manu page.
+
+![reconnect](_img/7-enable.png)
